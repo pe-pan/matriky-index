@@ -1,0 +1,16 @@
+archiv: "soapraha"
+kniha: "7355"
+nazev: "Křivsoudov 08 – O 1778–1784"
+farnost: "Křivsoudov"
+roky: "1778–1784"
+obsah: "fara Křivsoudov (okr. Benešov); oddaní 1778–1784; snímek = číslo snímku ve stažené knize, L/R = levá/pravá strana"
+url: "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7355"
+snimku: 22
+poznamka: "jedno čtení jazykovým modelem, člověk je nekontroloval; konce řádků v textu značené nejsou; sloupec osoby je z textu vybraný skriptem, jména zůstávají v pádu, v jakém jsou v zápisu (otec: Jana Zelenky)"
+precteno_cele:
+  - snimky: "14, 16"
+    typ: O
+    cetl: asteriuscz + claude-opus-5-6/medium 2026-12-23
+  - snimky: "7–13, 15, 18–20"
+    typ: O
+    cetl: asteriuscz + claude-opus-5-6/medium 2026-12-24
