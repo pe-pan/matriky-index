@@ -1,8 +1,16 @@
 archiv: "zaopava"
 kniha: "be83b4ec"
 nazev: "O Klimkovice, Lagnov 1859–1879, inv. č. 302, sign. Bi VI 26"
+signatura: "Bi VI 26"
 druh: "matrika"
 farnost: "Klimkovice"
 roky: "1859–1879"
 url: "https://digi.archives.cz/da/permalink?xid=be83b4ec-f13c-102f-8255-0050568c0263"
-obsah: "O; snímek = pořadové číslo skenu v prohlížeči ZA Opava"
+snimku: 102
+obsah: "O 1–80 (sňatky 1859–1879), rejstřík ženichů a prázdné listy 81–102; snímek = pořadové číslo skenu v prohlížeči ZA Opava"
+pismo: "němčina a čeština, kurent a latinka, tabulka"
+precteno_cele:
+  - snimky: "1–80"
+    typ: O
+    cetl: PecaKL + claude-opus-5-6/medium 2026-12-28
+    poznamka: počty sňatků porovnány s ročními součty v knize (všechny roky 1859–1879 souhlasí) a jména ženichů s rejstříkem na konci knihy
