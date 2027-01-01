@@ -1,0 +1,25 @@
+archiv: "soapraha"
+kniha: "7309"
+nazev: "Křivsoudov 01 – N, O, Z 1681–1717"
+farnost: "Křivsoudov"
+roky: "1681–1717"
+obsah: "fara Křivsoudov (okr. Benešov); narození (sn. 6–95), oddaní (sn. 99–132), zemřelí (sn. 133–166); snímek = číslo snímku ve stažené knize, L/R = levá/pravá strana"
+url: "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7309"
+snimku: 168
+poznamka: "jedno čtení jazykovým modelem, člověk je nekontroloval; konce řádků v textu značené nejsou; sloupec osoby je z textu vybraný skriptem, jména zůstávají v pádu, v jakém jsou v zápisu (otec: Jana Zelenky)"
+precteno_cele:
+  - snimky: "7, 9, 11, 13–14, 19, 23, 25–26, 28–29, 39, 41, 43, 46, 52, 59–61, 68, 77, 81–82"
+    typ: N
+    cetl: asteriuscz + claude-opus-5-6/medium 2026-12-23
+  - snimky: "6, 8, 10, 12, 15–18, 20–22, 24, 27, 31–33, 35–38, 42, 44–45, 47–48, 50–51, 53–58, 62–67, 69–76, 78, 83–92, 94–97"
+    typ: N
+    cetl: asteriuscz + claude-opus-5-6/medium 2026-12-24
+  - snimky: "99–111, 114–117, 119, 121, 123–125, 127–129"
+    typ: O
+    cetl: asteriuscz + claude-opus-5-6/medium 2026-12-24
+  - snimky: "136, 142–143"
+    typ: Z
+    cetl: asteriuscz + claude-opus-5-6/medium 2026-12-23
+  - snimky: "133–135, 137–140, 144–146, 148–166"
+    typ: Z
+    cetl: asteriuscz + claude-opus-5-6/medium 2026-12-24
