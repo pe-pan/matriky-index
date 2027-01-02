@@ -1,0 +1,19 @@
+archiv: "vca"
+kniha: "9c039c65"
+nazev: "Sbírka matrik Východočeského kraje, sign.: 859, 1771-4.1784"
+farnost: "Heřmanův Městec"
+roky: "1771–1784"
+url: "https://aron.vychodoceskearchivy.cz/apu/9c039c65-0630-4251-ac22-8c0118562c91"
+snimku: 315
+obsah: "snímek = číslo snímku na portálu, L a R = levá a pravá strana; narození od sn. 8, sňatky kolem sn. 205–222, zemřelí sn. 230–314; latinsky, i obvod Morašice a Vápenný Podol"
+poznamka: "přečtena jen část knihy (130 snímků z 315), tyto snímky celé; narození chybějí 8/1771 – 9/1780 a sn. 121"
+precteno_cele:
+  - snimky: "8–10, 120, 122–159"
+    typ: N
+    cetl: chalda, claude-opus-5-6/medium 2027-01-02
+  - snimky: "205, 221–222"
+    typ: O
+    cetl: chalda, claude-opus-5-6/medium 2027-01-02
+  - snimky: "230R, 231–314"
+    typ: Z
+    cetl: chalda, claude-opus-5-6/medium 2027-01-02
